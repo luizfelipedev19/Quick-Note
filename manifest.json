@@ -1,0 +1,19 @@
+{
+
+    "manifest_version": 2,
+    "name": "Quick Notes",
+    "version": "1.0",
+    "description": "Anotações rápidas vinculadas ao site que voce esta visitando",
+    "icons": {
+        "64": "icons/write.png"
+    } ,
+    "browser_action": {
+        "default_popup": "popup.html",
+        "default_icon": "icons/write.png",
+        "default_title": "Quick Notes"
+    },
+    "permissions": [
+        "storage",
+        "activeTab"
+    ]
+}
